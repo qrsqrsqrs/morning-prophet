@@ -1,0 +1,3 @@
+Please install the "Morning Paper" skill from https://raw.githubusercontent.com/qrsqrsqrs/morning-prophet/main/SKILL.md (save it as one of your skills). Download https://github.com/qrsqrsqrs/morning-prophet/archive/refs/heads/main.zip, unzip it, and put the `engine/` folder into `~/morning-paper/engine/`. Put DESIGN.md from https://raw.githubusercontent.com/qrsqrsqrs/morning-prophet/main/DESIGN.md into `~/morning-paper/`.
+
+Then set up my personal newspaper: don't interview me, look at what you already know about me and suggest 5–7 topic sections. After I pick, save them and make my first issue.

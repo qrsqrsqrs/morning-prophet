@@ -1,0 +1,1 @@
+Фото в образце (ракета, Луна, кофе, кот) взяты из набора scikit-image: https://github.com/scikit-image/scikit-image/tree/v0.22.0/skimage/data

@@ -1,0 +1,303 @@
+{
+ "paper": {
+  "title": "The Morning Prophet",
+  "over": "The Daily Edition",
+  "motto": "All the news worth knowing before breakfast",
+  "issue": "1",
+  "date": "2027-01-01",
+  "city": "Published in Port Harrow",
+  "price": "Price: one cup of coffee",
+  "emblem": "raven",
+  "sample": "Sample: every story and figure is fictional",
+  "stamp": "Fresh edition"
+ },
+ "briefs": [
+  {
+   "label": "Weather in Port Harrow",
+   "value": "−4°, snow",
+   "note": "fog by evening, wind off the bay"
+  },
+  {
+   "label": "Sunrise",
+   "value": "08:12",
+   "note": "sunset 16:31, days growing longer"
+  },
+  {
+   "label": "Harbour index",
+   "value": "2,184",
+   "note": "up 1.3% on the day"
+  },
+  {
+   "label": "Exchange rate",
+   "value": "1.08",
+   "note": "crowns per dollar, 1.06 yesterday"
+  },
+  {
+   "label": "On the roads",
+   "value": "Level 3",
+   "note": "Carriage Street closed until noon"
+  },
+  {
+   "label": "Reward",
+   "value": "10,000 crowns",
+   "note": "for news of the missing bridge lantern"
+  }
+ ],
+ "lead": {
+  "kicker": "Exclusive",
+  "over": "First night launch from Port Harrow",
+  "headline": [
+   "Rocket climbs into the sky",
+   "on a snowy night while the town drinks tea",
+   "above the old harbour"
+  ],
+  "side": "The town stayed awake till dawn",
+  "deck": "The first night launch from the harbour pad went ahead without delay. The roar was heard across the river, and the town hall windows rattled for four minutes.",
+  "media": {
+   "src": "media/rocket.jpg",
+   "caption": "Liftoff at 04:12. Photo taken from the roof of the lighthouse tower. Illustration",
+   "focus": "50% 40%"
+  },
+  "author": "Martha Rook",
+  "source": "Our own correspondent",
+  "body": [
+   "At twelve minutes past four in the morning the sky above the old harbour turned as bright as noon. The rocket rose from a pad where coal was still unloaded three years ago, and two minutes later it vanished into the snow clouds. The townspeople who had gathered on the quay since evening were silent at first, then broke into applause.",
+   "Preparations took eleven hours. Engineers checked the valves twice: the frost had deepened and the fuel line was covered in ice. \"We waited for a gap in the clouds and got it nine minutes before the deadline,\" said launch director Agatha Heather. A postponement, she said, would have cost the team another two weeks.",
+   "On board are six small satellites. Two will watch the ice on the northern rivers, one will map the lights of the town at night, and the other three carry experiments built by students of Harrow University. The first signal arrived forty minutes after liftoff and was perfectly clear.",
+   "Not everyone was pleased. The keeper of the town menagerie reported that the owls refused their breakfast, and residents of Carriage Street counted seven cracked windows. The town hall has promised to pay for the glass by the end of the week. Claims are accepted in room thirteen from nine in the morning.",
+   "Those who slept through it were less lucky, but not entirely. The smoke trail stayed in the sky almost until dawn, and photographers managed to catch it from the bridge, from the bell tower and even from the window of a bakery. The best pictures will appear in the Sunday edition."
+  ]
+ },
+ "stories": [
+  {
+   "tag": "Sky",
+   "headline": "The moon rose in the fog",
+   "media": {
+    "src": "media/moon.mp4",
+    "type": "video",
+    "caption": "Fog over the observatory. A living photo"
+   },
+   "source": "Harrow Observatory",
+   "body": [
+    "The astronomers of Port Harrow spent the night filming the Moon through thin fog. In such weather the dome is usually closed, but the duty observer decided to take the risk and switched on the camera.",
+    "The result is almost a minute of living footage: the shadows inside the craters appear and fade again. \"The fog works like a soft filter,\" the observer explained. The recording will go into the observatory's winter album.",
+    "Tonight the telescope will be open to everyone from six in the evening. Entry is free, but the stairs are cold, so bring a scarf and a thermos."
+   ]
+  },
+  {
+   "tag": "Markets",
+   "headline": "The crown holds firm",
+   "style": "ink",
+   "chart": {
+    "type": "line",
+    "title": "Crowns per dollar",
+    "note": "Seven days",
+    "source": "Harrow Exchange, sample",
+    "labels": [
+     "Thu",
+     "Fri",
+     "Sat",
+     "Sun",
+     "Mon",
+     "Tue",
+     "Wed"
+    ],
+    "values": [
+     1.02,
+     1.03,
+     1.03,
+     1.05,
+     1.04,
+     1.06,
+     1.08
+    ]
+   },
+   "source": "Harrow Exchange",
+   "body": [
+    "The crown has risen for the third day in a row. At the close a dollar bought 1.08 crowns. Traders link the rise to the harbour, where orders have picked up since the night launch.",
+    "Cautious voices point out that volumes are small after the holidays and any move looks bigger than it is. Senior broker Ignatius Owl advises patience: \"January will put everything in its place.\"",
+    "The main event of the day is set for noon, when the treasury announces its rate. Most of those asked expect it to stay unchanged."
+   ]
+  },
+  {
+   "tag": "Town",
+   "headline": [
+    "The bridge",
+    "lost its lantern"
+   ],
+   "source": "Town Guard",
+   "body": [
+    "During the night a cast-iron lantern weighing forty kilograms disappeared from Raven Bridge. The guard found tracks of a sledge that end right at the water.",
+    "The lantern had stood for one hundred and twelve years and survived two floods. The bridge keeper is sure the thief knew where the bolts were loose. The lamp inside had been changed only on Monday.",
+    "Ten thousand crowns are offered for information. Meanwhile two guards with hand lanterns keep watch on the bridge, and passers-by already say it feels cosier this way."
+   ]
+  },
+  {
+   "tag": "Faces",
+   "headline": [
+    "Baron the cat",
+    "appointed night watchman"
+   ],
+   "style": "box",
+   "media": {
+    "src": "media/cat.jpg",
+    "caption": "Baron on duty. Illustration",
+    "focus": "50% 35%"
+   },
+   "source": "Town Records Office",
+   "body": [
+    "The town records office has taken on a cat. Baron is responsible for the third floor, where mice have reached the census of the last century.",
+    "In his first week not a single document was lost. His wages are paid in fish, on Tuesdays and Fridays.",
+    "A sign with his name already hangs on the door of the floor. Visitors are asked to keep quiet and not to bring cream."
+   ]
+  },
+  {
+   "tag": "Technology",
+   "headline": "Machine reads old letters",
+   "source": "Harrow University",
+   "body": [
+    "Researchers at the university have taught a program to decipher the handwriting of old clerks. In one night it read four thousand letters, a task that would have taken the archivists two years.",
+    "Mistakes are still common: the machine stubbornly reads the word \"cheese\" as \"choose\". Every page is therefore checked by a person. The letters will be opened to the public in spring, together with an index of names and streets.",
+    "Among the finds so far are a recipe for ink and a complaint about a loud rooster."
+   ]
+  },
+  {
+   "tag": "Morning",
+   "headline": "Coffee prices to rise",
+   "media": {
+    "src": "media/coffee.jpg",
+    "caption": "A cup at the Black Bean. Illustration"
+   },
+   "source": "Guild of Coffee Houses",
+   "body": [
+    "From January a cup of coffee in Port Harrow will cost two crowns more. The coffee houses blame the ice on the river: the beans now travel the long way round, over the mountain pass.",
+    "The Black Bean promises to keep the old price until eight in the morning. People are already queuing there from seven."
+   ]
+  },
+  {
+   "tag": "Sport",
+   "headline": "Ice race decided in the dark",
+   "source": "Ice Club",
+   "body": [
+    "Twelve sledges set out on the ice and nine reached the finish. The winner was Lydia Swift, who passed her rivals on the last bend just as the lights on the track went out.",
+    "\"I steered by the sound of the bell,\" she said. The judges conferred for twenty minutes before confirming the result. The next race is on Saturday, and the track is promised torchlight."
+   ]
+  }
+ ],
+ "charts": [
+  {
+   "type": "columns",
+   "title": "Snow in Port Harrow",
+   "note": "Centimetres per month",
+   "source": "Weather station, sample",
+   "labels": [
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "values": [
+    0,
+    0,
+    2,
+    9,
+    21,
+    34
+   ],
+   "unit": "cm",
+   "highlight": "Dec"
+  },
+  {
+   "type": "line",
+   "title": "Harbour traffic fell as the ice arrived",
+   "note": "Ships entering the harbour per day",
+   "source": "Harbour office, sample",
+   "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+   ],
+   "series": [
+    {
+     "name": "This week",
+     "values": [
+      30,
+      29,
+      27,
+      24,
+      21,
+      17,
+      12
+     ]
+    },
+    {
+     "name": "Last week",
+     "values": [
+      31,
+      32,
+      30,
+      31,
+      29,
+      28,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "What the market talked about",
+   "note": "Share of conversations",
+   "source": "Paper survey, sample",
+   "unit": "%",
+   "labels": [
+    "Rocket",
+    "Lantern",
+    "Weather",
+    "Baron the cat"
+   ],
+   "values": [
+    46,
+    27,
+    16,
+    11
+   ],
+   "highlight": "Rocket"
+  }
+ ],
+ "notices": [
+  {
+   "art": "key",
+   "title": "Locks and Keys",
+   "text": "We open everything but other people's doors. 9 Carriage St"
+  },
+  {
+   "art": "hourglass",
+   "title": "Clock Repair",
+   "text": "We mend time quickly and quietly"
+  },
+  {
+   "art": "bat",
+   "title": "Night Theatre",
+   "text": "\"The Shadow of the Lighthouse\", starts at midnight"
+  },
+  {
+   "art": "rose",
+   "title": "Winter Flowers",
+   "text": "Black roses from the greenhouse. Cheaper in the morning"
+  }
+ ],
+ "footer": [
+  "Sky: top left",
+  "Markets: top right",
+  "Figures of the day: below the lead story",
+  "Notices: bottom right",
+  "Next edition tomorrow before dawn"
+ ]
+}
