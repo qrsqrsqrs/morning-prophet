@@ -1,10 +1,10 @@
 # The Morning Prophet 📰
 
-an ai that makes you a personal newspaper every morning
+An AI that makes you a personal newspaper every morning
 
 ![The Morning Prophet — sample issue (fictional news)](images/full.jpg)
 
-[Open the sample issue](example/example.html)
+[Open the sample issue](https://htmlpreview.github.io/?https://github.com/qrsqrsqrs/morning-prophet/blob/main/example/example.html)
 
 ## What you get
 
@@ -41,8 +41,8 @@ Sample issue (fictional news):
 
 ## Want a different look?
 
-Give [`DESIGN.md`](DESIGN.md) to your coding AI and ask it to restyle the template.
+Give [`DESIGN.md`](DESIGN.md) (and the [`engine/`](engine/) folder) to your coding AI and ask it to restyle the template.
 
 ---
 
-made by [@whoisgosha](https://x.com/whoisgosha)
+Made by [@whoisgosha](https://x.com/whoisgosha)
